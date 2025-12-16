@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.header {
+  background-color: #1DB954;
+  padding: 20px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+.container {
+  padding: 30px;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+/* GRID DE LISTAS */
+.listas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+/* TARJETA */
+.lista {
+  background-color: #1e1e1e;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* 🔥 IMÁGENES MISMO TAMAÑO */
+.lista img {
+  width: 100%;
+  height: 180px;          /* tamaño fijo */
+  object-fit: cover;      /* recorta sin deformar */
+  border-radius: 10px;
+}
+
+/* TEXTO */
+.lista p {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.footer {
+  background-color: #000;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}

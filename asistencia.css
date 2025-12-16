@@ -1,0 +1,48 @@
+/* styles.css */
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #f4f4f4;
+}
+
+
+header {
+background-color: #1db954;
+color: white;
+text-align: center;
+padding: 20px;
+}
+
+
+.container {
+width: 90%;
+max-width: 800px;
+margin: 20px auto;
+}
+
+
+.help-box {
+background-color: white;
+padding: 15px;
+margin-bottom: 15px;
+border-radius: 6px;
+}
+
+
+.help-box h2 {
+margin-top: 0;
+}
+
+
+.help-box ul {
+padding-left: 20px;
+}
+
+
+footer {
+background-color: #222;
+color: white;
+text-align: center;
+padding: 10px;
+margin-top: 30px;
+}

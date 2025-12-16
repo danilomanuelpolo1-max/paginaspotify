@@ -1,0 +1,74 @@
+/* styles.css */
+body {
+margin: 0;
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background-color: #f4f4f4;
+font-family: Arial, sans-serif;
+}
+
+
+.register-box {
+background-color: white;
+width: 320px;
+padding: 25px;
+border-radius: 8px;
+text-align: center;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.register-box h1 {
+margin-bottom: 10px;
+}
+
+
+.register-box p {
+font-size: 14px;
+color: #555;
+}
+
+
+.register-box form {
+margin-top: 15px;
+}
+
+
+.register-box input {
+width: 100%;
+padding: 10px;
+margin: 8px 0;
+border: 1px solid #ccc;
+border-radius: 4px;
+}
+
+
+.register-box button {
+width: 100%;
+padding: 10px;
+background-color: #1db954;
+color: white;
+border: none;
+border-radius: 20px;
+font-size: 14px;
+cursor: pointer;
+}
+
+
+.register-box button:hover {
+background-color: #17a34a;
+}
+
+
+.login {
+margin-top: 15px;
+font-size: 13px;
+}
+
+
+.login a {
+color: #1db954;
+text-decoration: none;
+}

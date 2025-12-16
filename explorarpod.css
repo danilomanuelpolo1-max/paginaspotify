@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.header {
+  background-color: #1DB954;
+  padding: 20px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+.container {
+  padding: 30px;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+/* GRID DE PODCASTS */
+.podcasts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+/* TARJETA */
+.podcast {
+  background-color: #1e1e1e;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* IMÁGENES MISMO TAMAÑO */
+.podcast img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* TEXTO */
+.podcast p {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.footer {
+  background-color: #000;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}

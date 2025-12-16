@@ -1,0 +1,70 @@
+/* styles.css */
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f4f4;
+margin: 0;
+padding: 0;
+}
+
+
+header {
+background-color: #222;
+color: #fff;
+padding: 15px;
+text-align: center;
+}
+
+
+.container {
+width: 90%;
+max-width: 900px;
+margin: 20px auto;
+}
+
+
+.song {
+background-color: #fff;
+padding: 15px;
+margin-bottom: 10px;
+border-radius: 5px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+
+.song-info h3 {
+margin: 0;
+font-size: 18px;
+}
+
+
+.song-info p {
+margin: 0;
+color: #666;
+font-size: 14px;
+}
+
+
+.download-btn {
+text-decoration: none;
+background-color: #007bff;
+color: white;
+padding: 8px 12px;
+border-radius: 4px;
+font-size: 14px;
+}
+
+
+.download-btn:hover {
+background-color: #0056b3;
+}
+
+
+footer {
+text-align: center;
+padding: 10px;
+background-color: #222;
+color: #fff;
+margin-top: 30px;
+}
